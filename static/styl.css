@@ -1,0 +1,27 @@
+body {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 16px;
+    font-family: sans-serif;
+    color: #222;
+    background: #f4f6f8;
+}
+
+input, button {
+    padding: 8px;
+    font-size: 16px;
+}
+
+.cisla {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(70px, 1fr));
+    gap: 8px;
+}
+
+.cisla span {
+    padding: 8px;
+    text-align: center;
+    background: white;
+    border: 1px solid #ccd3da;
+    border-radius: 6px;
+}

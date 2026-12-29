@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Prvočísla</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styl.css') }}">
+</head>
+<body>
+    <h1>Prvočísla</h1>
+
+    <form>
+        <label for="konec">Hledat od 0 do:</label>
+        <input id="konec" name="konec" type="number" min="0" max="{{ nejvyssi }}" value="{{ konec }}">
+        <button>Spočítat</button>
+    </form>
+
+    <p>Od 0 do {{ konec }} je prvočísel: <strong>{{ nalezena|length }}</strong></p>
+
+    <div class="cisla">
+        {% for cislo in nalezena %}
+        <span>{{ cislo }}</span>
+        {% endfor %}
+    </div>
+</body>
+</html>
