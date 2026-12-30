@@ -1,12 +1,8 @@
-<!DOCTYPE html>
-<html lang="cs">
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Prvočísla</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='styl.css') }}">
-</head>
-<body>
+{% extends "zaklad.html" %}
+
+{% block nadpis %}Prvočísla{% endblock %}
+
+{% block obsah %}
     <h1>Prvočísla</h1>
 
     <form>
@@ -22,5 +18,4 @@
         <span>{{ cislo }}</span>
         {% endfor %}
     </div>
-</body>
-</html>
+{% endblock %}

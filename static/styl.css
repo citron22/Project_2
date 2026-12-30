@@ -25,3 +25,21 @@ input, button {
     border: 1px solid #ccd3da;
     border-radius: 6px;
 }
+
+nav {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+nav a {
+    padding: 8px 16px;
+    color: white;
+    background: #2b5b84;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background: #1d4263;
+}

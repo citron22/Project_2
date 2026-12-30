@@ -13,14 +13,12 @@ def uvod():
     fahrenheit = na_fahrenheit(celsius)
     kelvin = na_kelvin(celsius)
 
-    return f"""
-    <h1>Převodník teploty</h1>
-    <form>
-        <input name="celsius" value="{celsius}">
-        <button>Převést</button>
-    </form>
-    <p>{celsius} °C je {fahrenheit} °F a {kelvin} K</p>
-    """
+    return render_template(
+        "teplota.html",
+        celsius=celsius,
+        fahrenheit=fahrenheit,
+        kelvin=kelvin,
+    )
 
 
 @app.route("/prvocisla")

@@ -1,0 +1,15 @@
+{% extends "zaklad.html" %}
+
+{% block nadpis %}Převodník teploty{% endblock %}
+
+{% block obsah %}
+    <h1>Převodník teploty</h1>
+
+    <form>
+        <label for="celsius">Stupně Celsia:</label>
+        <input id="celsius" name="celsius" type="number" step="any" value="{{ celsius }}">
+        <button>Převést</button>
+    </form>
+
+    <p>{{ celsius }} °C je <strong>{{ fahrenheit }} °F</strong> a <strong>{{ kelvin }} K</strong></p>
+{% endblock %}
